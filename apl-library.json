@@ -1,20 +1,20 @@
 {
-  "name": "hupper",
-  "package": "hupper",
-  "version": "1.0.0",
-  "title": "مكتبة hupper — مكتبة hupper للغة APL للغة APL",
-  "description": "مكتبة hupper للغة APL. كلمات عربية للغة APL تلف حزمة hupper.",
-  "entry": "hupper_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hupper"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hupper"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hupper"
+ "name": "hupper",
+ "package": "hupper",
+ "version": "1.0.0",
+ "title": "مكتبة hupper للغة APL",
+ "description": "مكتبة hupper للغة APL. كلمات عربية للغة APL تلف حزمة hupper.",
+ "entry": "hupper_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hupper"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hupper"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hupper"
 }
