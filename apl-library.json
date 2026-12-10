@@ -3,7 +3,7 @@
  "package": "hupper",
  "version": "1.0.0",
  "title": "مكتبة hupper للغة APL",
- "description": "مكتبة hupper للغة APL. كلمات عربية للغة APL تلف حزمة hupper.",
+ "description": "مراقبة الملفات وإعادة تشغيل الخدمات بأسماء عربية: إضافة المسارات وإيقاف المراقبة.",
  "entry": "hupper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
